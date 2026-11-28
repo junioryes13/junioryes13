@@ -1,16 +1,57 @@
-## Hi there 👋
 
-<!--
-**junioryes13/junioryes13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Leonardo Junior!
+💻 **Desenvolvedor Backend** | ☁️ **AWS** | 🤖 **Inteligência Artificial e Data Science**
 
-Here are some ideas to get you started:
+Sou desenvolvedor backend com cerca de 5 anos de experiência, trabalhando principalmente com **Java, Kotlin e Python**. Tenho experiência no desenvolvimento de serviços e aplicações utilizando arquitetura de microsserviços e arquitetura hexagonal, além de atuar com soluções e serviços na AWS. Também gosto de explorar novas tecnologias e ampliar meus conhecimentos em engenharia de software, cloud e dados.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎓 **Formação:** Sistemas de Informação e pós-graduação em Inteligência Artificial e Data Science  
+🏅 **Certificação:** AWS Certified Cloud Practitioner
+
+## 🛠️ Tecnologias e ferramentas
+
+### Linguagens
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+
+### Backend e arquitetura
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-333333?style=flat-square)
+![Hexagonal Architecture](https://img.shields.io/badge/Hexagonal_Architecture-333333?style=flat-square)
+![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+
+### Cloud e dados — AWS
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white)
+![S3](https://img.shields.io/badge/Amazon_S3-569A31?style=flat-square&logo=amazons3&logoColor=white)
+![Glue](https://img.shields.io/badge/AWS_Glue-545B64?style=flat-square)
+![Athena](https://img.shields.io/badge/Amazon_Athena-232F3E?style=flat-square)
+![DynamoDB](https://img.shields.io/badge/Amazon_DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white)
+![SQS](https://img.shields.io/badge/Amazon_SQS-FF4F8B?style=flat-square)
+![SNS](https://img.shields.io/badge/Amazon_SNS-FF9900?style=flat-square)
+![CloudWatch](https://img.shields.io/badge/Amazon_CloudWatch-FF9900?style=flat-square)
+
+### Frontend e outras ferramentas
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+## 📚 Áreas de interesse
+
+- Desenvolvimento backend e APIs
+- Arquitetura de microsserviços e arquitetura hexagonal
+- Computação em nuvem e soluções AWS
+- Inteligência Artificial e Data Science
+- Engenharia de software e boas práticas de desenvolvimento
+
+## 📊 Estatísticas do GitHub
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=junioryes13&show_icons=true&theme=radical&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=junioryes13&layout=compact&theme=radical&hide_border=true)
+
+## 📫 Vamos nos conectar?
+
+[LinkedIn](https://www.linkedin.com/in/junioryes13/) | [GitHub](https://github.com/junioryes13)
