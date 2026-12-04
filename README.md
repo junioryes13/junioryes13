@@ -53,8 +53,8 @@ Sou desenvolvedor backend com cerca de 5 anos de experiência, trabalhando princ
 ## 📊 GitHub
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Perfil-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Perfil no GitHub" />
-  <img src="https://img.shields.io/badge/Contribui%C3%A7%C3%B5es-P%C3%BAblicas-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Contribuições públicas" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=junioryes13&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=junioryes13&layout=compact&theme=github_dark&hide_border=true" alt="Linguagens mais utilizadas" />
 </p>
 
 ## 📫 Vamos nos conectar?
