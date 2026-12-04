@@ -1,9 +1,9 @@
-# Hi there, I'm Leonardo Junior!
-💻 **Desenvolvedor Backend** | ☁️ **AWS** | 🤖 **Inteligência Artificial e Data Science**
+# Olá, sou Leonardo Júnior!
+💻 **Desenvolvedor backend** | ☁️ **AWS** | 🤖 **Inteligência artificial e ciência de dados**
 
-Sou desenvolvedor backend com cerca de 5 anos de experiência, trabalhando principalmente com **Java, Kotlin e Python**. Tenho experiência no desenvolvimento de serviços e aplicações utilizando arquitetura de microsserviços e arquitetura hexagonal, além de atuar com soluções e serviços na AWS. Também gosto de explorar novas tecnologias e ampliar meus conhecimentos em engenharia de software, cloud e dados.
+Atuo como desenvolvedor backend há cerca de cinco anos, principalmente com **Java, Kotlin e Python**. Tenho experiência no desenvolvimento de serviços e aplicações com arquiteturas de microsserviços e hexagonal, além de trabalhar com soluções na AWS. Também gosto de explorar novas tecnologias e aprofundar meus conhecimentos em engenharia de software, computação em nuvem e dados.
 
-🎓 **Formação:** Sistemas de Informação e pós-graduação em Inteligência Artificial e Data Science  
+🎓 **Formação:** Sistemas de Informação e pós-graduação em Inteligência artificial e ciência de dados  
 🏅 **Certificação:** AWS Certified Cloud Practitioner
 
 ## 🛠️ Tecnologias e ferramentas
@@ -16,11 +16,10 @@ Sou desenvolvedor backend com cerca de 5 anos de experiência, trabalhando princ
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
 </p>
 
-
 ### Backend e arquitetura
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![Microservices](https://img.shields.io/badge/Microservices-333333?style=flat-square)
-![Hexagonal Architecture](https://img.shields.io/badge/Hexagonal_Architecture-333333?style=flat-square)
+![Microsserviços](https://img.shields.io/badge/Microsservi%C3%A7os-333333?style=flat-square)
+![Arquitetura hexagonal](https://img.shields.io/badge/Arquitetura_hexagonal-333333?style=flat-square)
 ![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
 
 ### Cloud e dados — AWS
@@ -34,20 +33,19 @@ Sou desenvolvedor backend com cerca de 5 anos de experiência, trabalhando princ
 ![SNS](https://img.shields.io/badge/Amazon_SNS-FF9900?style=flat-square)
 ![CloudWatch](https://img.shields.io/badge/Amazon_CloudWatch-FF9900?style=flat-square)
 
-### Frontend e outras ferramentas
+### Front-end e outras ferramentas
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 
-
 ## 📚 Áreas de interesse
 
 - Desenvolvimento backend e APIs
 - Arquitetura de microsserviços e arquitetura hexagonal
-- Computação em nuvem e soluções AWS
-- Inteligência Artificial e Data Science
+- Computação em nuvem e soluções na AWS
+- Inteligência artificial e ciência de dados
 - Engenharia de software e boas práticas de desenvolvimento
 
 ## 📊 GitHub
@@ -63,11 +61,11 @@ Sou desenvolvedor backend com cerca de 5 anos de experiência, trabalhando princ
   <a href="https://github.com/junioryes13">
     <img src="https://img.shields.io/badge/GitHub-junioryes13-181717?style=for-the-badge&logo=github" alt="GitHub" />
   </a>
-  <a href="https://www.linkedin.com/in/junioryes13/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+  <a href="https://www.linkedin.com/in/junioryes13/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="mailto:leojunior1326@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
   </a>
 </p>
 
